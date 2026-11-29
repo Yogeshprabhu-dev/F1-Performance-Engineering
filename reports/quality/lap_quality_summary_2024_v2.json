@@ -1,0 +1,27 @@
+{
+    "season": 2024,
+    "version": "V2",
+    "input_records": 46394,
+    "output_records": 46394,
+    "classification_counts": {
+        "STANDARD_CANDIDATE": 35250,
+        "NOT_ASSESSED_SHORT_STINT": 6251,
+        "REVIEW_PACE_ANOMALY": 4587,
+        "REVIEW_SECTOR_ANOMALY": 306
+    },
+    "confidence_counts": {
+        "NONE": 41501,
+        "HIGH": 4587,
+        "MEDIUM": 306
+    },
+    "thresholds": {
+        "baseline_quantile": 0.35,
+        "minimum_valid_stint_laps": 4,
+        "minimum_sector_baseline_laps": 3,
+        "minimum_lap_deviation_seconds": 8.0,
+        "lap_deviation_ratio": 0.08,
+        "minimum_sector_deviation_seconds": 4.0,
+        "sector_deviation_ratio": 0.12
+    },
+    "important_note": "Anomalies are flagged for review, not automatically removed."
+}

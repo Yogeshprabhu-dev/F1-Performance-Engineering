@@ -1,0 +1,63 @@
+{
+    "project": "F1 Performance Engineering",
+    "season": 2024,
+    "round": 21,
+    "event": "São Paulo Grand Prix",
+    "session": "Race",
+    "session_t0_utc": "2024-11-03 14:38:02.746000",
+    "chequered_flag_utc": "2024-11-03 17:56:52",
+    "final_observed_track_status": "AllClear",
+    "methodology": {
+        "clock_conversion": "UTC timestamp = session.t0_date + session-relative time",
+        "status_intervals": "Each observed track-status transition remains valid until the next transition.",
+        "final_interval": "Final observed AllClear state bounded by the race-control chequered flag.",
+        "sector_overlap": "Sector intervals are intersected with track-status intervals. Intervals are clipped at the chequered flag.",
+        "exposure_unit": "Accumulated driver-sector seconds, not unique race-clock seconds."
+    },
+    "sectors": {
+        "S1": {
+            "valid_intervals": 941,
+            "counted_intervals": 941,
+            "clipped_at_chequered": 3,
+            "entirely_after_chequered": 0,
+            "exposure_seconds": {
+                "1": 20180.84,
+                "2": 285.123
+            },
+            "expected_duration_seconds": 20465.963,
+            "covered_duration_seconds": 20465.963,
+            "uncovered_duration_seconds": 0.0,
+            "validation_passed": true
+        },
+        "S2": {
+            "valid_intervals": 941,
+            "counted_intervals": 938,
+            "clipped_at_chequered": 11,
+            "entirely_after_chequered": 3,
+            "exposure_seconds": {
+                "1": 41581.083,
+                "2": 412.737
+            },
+            "expected_duration_seconds": 41993.82,
+            "covered_duration_seconds": 41993.82,
+            "uncovered_duration_seconds": -0.0,
+            "validation_passed": true
+        },
+        "S3": {
+            "valid_intervals": 943,
+            "counted_intervals": 929,
+            "clipped_at_chequered": 1,
+            "entirely_after_chequered": 14,
+            "exposure_seconds": {
+                "1": 16591.54,
+                "2": 509.467
+            },
+            "expected_duration_seconds": 17101.007,
+            "covered_duration_seconds": 17101.007,
+            "uncovered_duration_seconds": -0.0,
+            "validation_passed": true
+        }
+    },
+    "overall_validation_passed": true,
+    "source_files_modified": false
+}

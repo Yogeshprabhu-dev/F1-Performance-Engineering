@@ -1,0 +1,27 @@
+{
+    "common_distance_start_m": 10.208333333333334,
+    "common_distance_end_m": 5344.430555554985,
+    "comparison_points": 354,
+    "delta_convention": "VER minus LEC",
+    "channels": {
+        "Speed": {
+            "mean_delta": -0.16145219888564766,
+            "minimum_delta": -44.29951236312402,
+            "maximum_delta": 16.307973539678528
+        },
+        "Throttle": {
+            "mean_delta": -3.081191627281609,
+            "minimum_delta": -97.74183168319448,
+            "maximum_delta": 23.77217178775591
+        },
+        "RPM": {
+            "mean_delta": -93.14739841247307,
+            "minimum_delta": -1957.7831685416395,
+            "maximum_delta": 1839.3744047552518
+        }
+    },
+    "brake_active_points": {
+        "VER": 50,
+        "LEC": 48
+    }
+}

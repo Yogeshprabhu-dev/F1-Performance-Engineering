@@ -1,0 +1,23 @@
+{
+    "dataset": "2024 Bahrain Grand Prix Qualifying",
+    "validation_status": "PASS",
+    "driver_results_count": 20,
+    "lap_record_count": 267,
+    "unique_result_drivers": 20,
+    "unique_lap_drivers": 20,
+    "duplicate_driver_abbreviations": 0,
+    "duplicate_positions": 0,
+    "valid_lap_times": 169,
+    "missing_lap_times": 98,
+    "nonpositive_lap_times": 0,
+    "fastest_recorded_lap_seconds": 89.165,
+    "qualifying_stage_participation": {
+        "Q1": 20,
+        "Q2": 15,
+        "Q3": 10
+    },
+    "tyre_compound_distribution": {
+        "SOFT": 255,
+        "MEDIUM": 12
+    }
+}

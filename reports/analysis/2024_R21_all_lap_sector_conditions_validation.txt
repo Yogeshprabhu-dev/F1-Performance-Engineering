@@ -1,0 +1,38 @@
+SÃO PAULO 2024 ALL-LAP SECTOR CONDITIONS VALIDATION
+=================================================================
+Original lap records: 1134
+Expected sector records: 3402
+Generated sector records: 3402
+Duplicate Driver/LapNumber/Sector keys: 0
+Status-duration mismatches over 1 second: 14
+
+SECTOR SUMMARY
+sector  records  context_available  context_status_complete  yellow_exposed  safety_car_exposed  red_flag_exposed  vsc_exposed  after_race  clipped_at_chequered  strict_eligible  unique_drivers
+    S1     1134               1098                     1098              54                  88                 1           18           0                     3             1095              18
+    S2     1134               1095                     1095              86                 105                17           24           3                    11             1084              18
+    S3     1134               1119                     1119             110                  96                17           21          14                     1             1118              18
+
+INTERRUPTION TYPE COUNTS
+interruption_types
+NONE                   2814
+SAFETY_CAR              257
+YELLOW                  218
+VSC                      46
+RED_FLAG                 18
+YELLOW+VSC               17
+SAFETY_CAR+RED_FLAG      17
+YELLOW+SAFETY_CAR        15
+
+CONTEXT AVAILABILITY
+context_available
+True     3312
+False      90
+
+VALIDATION CHECKS
+-----------------------------------------------------------------
+row_count_correct: PASS
+no_duplicate_keys: PASS
+all_original_laps_represented: PASS
+no_negative_sector_durations: PASS
+
+OVERALL: PASS

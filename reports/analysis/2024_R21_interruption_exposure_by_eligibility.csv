@@ -1,0 +1,3 @@
+population,records,unique_drivers,has_yellow,has_safety_car,has_red_flag,has_vsc
+NON_STANDARD_ELIGIBLE,500,18,82,289,35,63
+STANDARD_ELIGIBLE,2797,18,168,0,0,0

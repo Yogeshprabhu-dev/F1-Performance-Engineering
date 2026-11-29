@@ -1,0 +1,27 @@
+
+# F1 data collection
+fastf1==3.9.2
+
+# Data processing
+pandas
+numpy
+scipy
+pyarrow
+
+# Visualization
+matplotlib
+plotly
+
+# Dashboard
+streamlit
+
+# Configuration
+pyyaml
+
+# Data validation and testing
+pandera
+pytest
+
+# Development
+jupyter
+tqdm

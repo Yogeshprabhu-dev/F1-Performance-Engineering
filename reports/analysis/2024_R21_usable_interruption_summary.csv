@@ -1,0 +1,4 @@
+exclusion_reason,sector_records,unique_drivers,has_yellow,has_safety_car,has_red_flag,has_vsc
+INACCURATE,332,18,46,246,0,24
+INACCURATE+PIT_ENTRY_EXIT,151,18,21,43,35,39
+INACCURATE+PIT_ENTRY_EXIT+MISSING_LAP_TIME,17,17,15,0,0,0

@@ -1,0 +1,69 @@
+SÃO PAULO 2024 RACE - COMPLETE LAP CONTEXT AUDIT
+=================================================================
+Year: 2024
+Round: 21
+Session: R
+Total records: 1134
+Eligible records: 943
+Excluded records: 191
+Track-status transitions: 31
+Chequered flag UTC: 2024-11-03 17:56:52
+
+CHEQUERED FLAG HANDLING
+-----------------------------------------------------------------
+Sectors starting at or after the flag are marked AFTER_RACE.
+Sectors crossing the flag are clipped at the flag.
+Sectors entirely before the flag retain their original end.
+
+VALIDATION RESULTS
+-----------------------------------------------------------------
+record_count_1134: PASS
+unique_driver_lap_keys: PASS
+all_original_records_preserved: PASS
+eligible_count_943: PASS
+chequered_flag_found: PASS
+S1_positive_duration: PASS
+S1_nonnegative_uncovered: PASS
+S1_coverage_arithmetic: PASS
+S1_status_sum_matches_covered: PASS
+S1_status_1_nonnegative: PASS
+S1_status_2_nonnegative: PASS
+S1_status_4_nonnegative: PASS
+S1_status_5_nonnegative: PASS
+S1_status_6_nonnegative: PASS
+S1_status_7_nonnegative: PASS
+S1_clipped_duration_valid: PASS
+S2_positive_duration: PASS
+S2_nonnegative_uncovered: PASS
+S2_coverage_arithmetic: PASS
+S2_status_sum_matches_covered: PASS
+S2_status_1_nonnegative: PASS
+S2_status_2_nonnegative: PASS
+S2_status_4_nonnegative: PASS
+S2_status_5_nonnegative: PASS
+S2_status_6_nonnegative: PASS
+S2_status_7_nonnegative: PASS
+S2_clipped_duration_valid: PASS
+S3_positive_duration: PASS
+S3_nonnegative_uncovered: PASS
+S3_coverage_arithmetic: PASS
+S3_status_sum_matches_covered: PASS
+S3_status_1_nonnegative: PASS
+S3_status_2_nonnegative: PASS
+S3_status_4_nonnegative: PASS
+S3_status_5_nonnegative: PASS
+S3_status_6_nonnegative: PASS
+S3_status_7_nonnegative: PASS
+S3_clipped_duration_valid: PASS
+
+SECTOR CONTEXT COVERAGE
+-----------------------------------------------------------------
+S1: 1098 available, 36 unavailable, 0 after race, 3 clipped
+S2: 1095 available, 39 unavailable, 3 after race, 11 clipped
+S3: 1119 available, 15 unavailable, 14 after race, 1 clipped
+
+S1 RECONSTRUCTION SUMMARY
+-----------------------------------------------------------------
+ORIGINAL: 1096
+NOT_POSSIBLE: 36
+RECONSTRUCTED_VALIDATED: 2

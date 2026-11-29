@@ -1,0 +1,4 @@
+sector,records,context_available,context_status_complete,yellow_exposed,safety_car_exposed,red_flag_exposed,vsc_exposed,any_interruption,after_race,clipped_at_chequered,strict_eligible,unique_drivers
+S1,940,940,940,46,0,0,0,0,0,0,940,18
+S2,929,929,929,59,0,0,0,0,0,0,929,18
+S3,928,928,928,63,0,0,0,0,0,0,928,18

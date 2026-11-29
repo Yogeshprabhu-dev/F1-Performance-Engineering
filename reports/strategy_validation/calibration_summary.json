@@ -1,0 +1,95 @@
+{
+  "total_races_inspected": 48,
+  "pit_loss_calibration": {
+    "fallback_used": false,
+    "baseline_pit_loss_s": 22.0,
+    "calibrated_green_pit_loss_s": 22.773,
+    "observed_sc_factor": 1.781,
+    "observed_vsc_factor": 1.797,
+    "by_condition": {
+      "GREEN": {
+        "count": 1157,
+        "median_s": 22.773,
+        "mean_s": 24.078,
+        "std_s": 5.869,
+        "iqr_s": 4.94,
+        "ci95_low_s": 23.739,
+        "ci95_high_s": 24.416,
+        "adequate_samples": true
+      },
+      "SC": {
+        "count": 17,
+        "median_s": 40.562,
+        "mean_s": 38.862,
+        "std_s": 6.796,
+        "iqr_s": 12.773,
+        "ci95_low_s": 35.632,
+        "ci95_high_s": 42.093,
+        "adequate_samples": true
+      },
+      "VSC": {
+        "count": 20,
+        "median_s": 40.919,
+        "mean_s": 39.529,
+        "std_s": 8.522,
+        "iqr_s": 14.062,
+        "ci95_low_s": 35.795,
+        "ci95_high_s": 43.264,
+        "adequate_samples": true
+      }
+    }
+  },
+  "tyre_degradation_calibration": {
+    "fuel_corrected": false,
+    "compounds": {
+      "HARD": {
+        "stint_count": 103,
+        "median_slope_s_per_lap": -0.0846,
+        "mean_slope_s_per_lap": -0.0774,
+        "std_slope_s_per_lap": 0.3229
+      },
+      "INTERMEDIATE": {
+        "stint_count": 94,
+        "median_slope_s_per_lap": -0.3127,
+        "mean_slope_s_per_lap": -0.4618,
+        "std_slope_s_per_lap": 0.5675
+      },
+      "MEDIUM": {
+        "stint_count": 99,
+        "median_slope_s_per_lap": -0.1169,
+        "mean_slope_s_per_lap": -0.0621,
+        "std_slope_s_per_lap": 0.7343
+      },
+      "SOFT": {
+        "stint_count": 101,
+        "median_slope_s_per_lap": -0.0421,
+        "mean_slope_s_per_lap": -0.1023,
+        "std_slope_s_per_lap": 0.5095
+      },
+      "WET": {
+        "stint_count": 2,
+        "median_slope_s_per_lap": -1.9532,
+        "mean_slope_s_per_lap": -1.9532,
+        "std_slope_s_per_lap": 1.0644
+      }
+    },
+    "note": "Observational green-flag stint slopes; confounded by fuel burn (~0.05-0.08 s/lap) and track evolution."
+  },
+  "out_of_sample_validation": {
+    "races_evaluated": 12,
+    "drivers_evaluated": 60,
+    "valid_pit_stops": 334,
+    "calibrated_metrics": {
+      "mae": 138.549,
+      "rmse": 169.166,
+      "bias": 66.494,
+      "median_ae": 113.123
+    },
+    "baseline_metrics": {
+      "mae": 138.549,
+      "rmse": 169.166,
+      "bias": 66.494,
+      "median_ae": 113.123
+    }
+  }
+}

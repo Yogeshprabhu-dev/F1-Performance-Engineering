@@ -1,0 +1,68 @@
+
+schema_version: "1.0"
+
+common_fields:
+  season:
+    type: integer
+    required: true
+
+  event_name:
+    type: string
+    required: true
+
+  session_name:
+    type: string
+    required: true
+
+  driver_number:
+    type: string
+    required: false
+
+telemetry:
+  columns:
+    - Date
+    - SessionTime
+    - Speed
+    - Throttle
+    - Brake
+    - RPM
+    - nGear
+    - DRS
+
+  units:
+    Speed: "km/h"
+    Throttle: "%"
+    RPM: "rpm"
+    nGear: "gear"
+    Brake: "boolean"
+
+lap_timing:
+  columns:
+    - LapNumber
+    - LapTime
+    - Sector1Time
+    - Sector2Time
+    - Sector3Time
+    - Compound
+    - TyreLife
+    - Stint
+
+position:
+  columns:
+    - Date
+    - SessionTime
+    - X
+    - Y
+    - Z
+    - Status
+
+weather:
+  columns:
+    - Time
+    - AirTemp
+    - TrackTemp
+    - Humidity
+    - Pressure
+    - Rainfall
+    - WindSpeed
+    - WindDirection

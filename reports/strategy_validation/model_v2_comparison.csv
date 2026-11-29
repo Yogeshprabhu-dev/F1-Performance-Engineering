@@ -1,0 +1,5 @@
+Candidate,MAE_s,RMSE_s,Bias_s,MedianAE_s,Coverage_pct,AvgWidth_s
+pace_only,106.792,141.546,-5.164,64.246,68.3,321.2
+pace_plus_pit,106.789,141.526,4.558,68.67,65.0,324.0
+pace_plus_tyre,106.792,141.546,-5.164,64.246,68.3,321.2
+pace_plus_pit_and_tyre,106.789,141.526,4.558,68.67,65.0,324.0

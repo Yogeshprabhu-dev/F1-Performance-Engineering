@@ -1,0 +1,64 @@
+{
+    "project": "F1 Performance Engineering",
+    "season": 2024,
+    "event": "Bahrain Grand Prix",
+    "session": "Qualifying",
+    "coordinate_unit": "metres",
+    "coordinate_conversion_factor": 10.0,
+    "drivers": {
+        "VER": {
+            "driver": "VER",
+            "driver_name": "Max Verstappen",
+            "original_samples": 702,
+            "valid_samples": 702,
+            "missing_coordinate_samples": 0,
+            "status_distribution": {
+                "OnTrack": 702
+            },
+            "x_min_m": -57.8,
+            "x_max_m": 749.8,
+            "y_min_m": -350.0124947627466,
+            "y_max_m": 834.7,
+            "speed_min_kmh": 71.0,
+            "speed_max_kmh": 322.0,
+            "median_position_step_m": 6.341263407046398,
+            "maximum_position_step_m": 29.358180213705424,
+            "first_sample": {
+                "x_m": -37.55114901665608,
+                "y_m": 137.05835207336412
+            },
+            "last_sample": {
+                "x_m": -37.79720141466394,
+                "y_m": 132.18265934148536
+            },
+            "distance_monotonic": true
+        },
+        "LEC": {
+            "driver": "LEC",
+            "driver_name": "Charles Leclerc",
+            "original_samples": 695,
+            "valid_samples": 695,
+            "missing_coordinate_samples": 0,
+            "status_distribution": {
+                "OnTrack": 695
+            },
+            "x_min_m": -57.85743161395702,
+            "x_max_m": 749.9050198447454,
+            "y_min_m": -349.98334114223985,
+            "y_max_m": 834.6673628604698,
+            "speed_min_kmh": 66.0,
+            "speed_max_kmh": 318.0,
+            "median_position_step_m": 6.4944705651028105,
+            "maximum_position_step_m": 35.67870513345464,
+            "first_sample": {
+                "x_m": -38.06329896162245,
+                "y_m": 128.3433361692181
+            },
+            "last_sample": {
+                "x_m": -38.018097939629925,
+                "y_m": 128.7342122611723
+            },
+            "distance_monotonic": true
+        }
+    }
+}

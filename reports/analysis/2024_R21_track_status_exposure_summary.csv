@@ -1,0 +1,7 @@
+sector,status_code,status_name,total_exposure_seconds,exposure_occurrences,drivers_affected
+S1,1,GREEN_CLEAR,20223.532,943,18
+S1,2,YELLOW,285.123,46,16
+S2,1,GREEN_CLEAR,41669.023,940,18
+S2,2,YELLOW,412.737,59,18
+S3,1,GREEN_CLEAR,16591.54,927,18
+S3,2,YELLOW,509.467,63,18

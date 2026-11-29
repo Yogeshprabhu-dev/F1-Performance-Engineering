@@ -1,0 +1,4 @@
+sector,Driver,Compound,tyre_age_bin,count,count,mean,mean,clear_count,yellow_count,clear_mean_seconds,yellow_mean_seconds,yellow_minus_clear_seconds,comparison_weight
+,,,,CLEAR,YELLOW,CLEAR,YELLOW,,,,,,
+S3,NOR,INTERMEDIATE,9,5.0,1.0,18.132600000000004,19.126,5.0,1.0,18.132600000000004,19.126,0.9933999999999976,1.0
+S3,RUS,INTERMEDIATE,9,5.0,1.0,18.0302,18.879,5.0,1.0,18.0302,18.879,0.8488000000000007,1.0

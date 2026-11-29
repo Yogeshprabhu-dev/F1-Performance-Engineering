@@ -1,0 +1,241 @@
+GrandPrix,Driver,Candidate,SignedError_s,AbsError_s
+Bahrain Grand Prix,ALO,pace_only,43.927,43.927
+Bahrain Grand Prix,ALO,pace_plus_pit,43.927,43.927
+Bahrain Grand Prix,ALO,pace_plus_tyre,43.927,43.927
+Bahrain Grand Prix,ALO,pace_plus_pit_and_tyre,43.927,43.927
+Bahrain Grand Prix,HAM,pace_only,71.095,71.095
+Bahrain Grand Prix,HAM,pace_plus_pit,71.095,71.095
+Bahrain Grand Prix,HAM,pace_plus_tyre,71.095,71.095
+Bahrain Grand Prix,HAM,pace_plus_pit_and_tyre,71.095,71.095
+Bahrain Grand Prix,LEC,pace_only,54.767,54.767
+Bahrain Grand Prix,LEC,pace_plus_pit,54.767,54.767
+Bahrain Grand Prix,LEC,pace_plus_tyre,54.767,54.767
+Bahrain Grand Prix,LEC,pace_plus_pit_and_tyre,54.767,54.767
+Bahrain Grand Prix,NOR,pace_only,56.336,56.336
+Bahrain Grand Prix,NOR,pace_plus_pit,56.336,56.336
+Bahrain Grand Prix,NOR,pace_plus_tyre,56.336,56.336
+Bahrain Grand Prix,NOR,pace_plus_pit_and_tyre,56.336,56.336
+Bahrain Grand Prix,PER,pace_only,65.727,65.727
+Bahrain Grand Prix,PER,pace_plus_pit,65.727,65.727
+Bahrain Grand Prix,PER,pace_plus_tyre,65.727,65.727
+Bahrain Grand Prix,PER,pace_plus_pit_and_tyre,65.727,65.727
+Saudi Arabian Grand Prix,ALB,pace_only,46.952,46.952
+Saudi Arabian Grand Prix,ALB,pace_plus_pit,46.952,46.952
+Saudi Arabian Grand Prix,ALB,pace_plus_tyre,46.952,46.952
+Saudi Arabian Grand Prix,ALB,pace_plus_pit_and_tyre,46.952,46.952
+Saudi Arabian Grand Prix,ALO,pace_only,47.217,47.217
+Saudi Arabian Grand Prix,ALO,pace_plus_pit,47.217,47.217
+Saudi Arabian Grand Prix,ALO,pace_plus_tyre,47.217,47.217
+Saudi Arabian Grand Prix,ALO,pace_plus_pit_and_tyre,47.217,47.217
+Saudi Arabian Grand Prix,BEA,pace_only,77.136,77.136
+Saudi Arabian Grand Prix,BEA,pace_plus_pit,77.136,77.136
+Saudi Arabian Grand Prix,BEA,pace_plus_tyre,77.136,77.136
+Saudi Arabian Grand Prix,BEA,pace_plus_pit_and_tyre,77.136,77.136
+Saudi Arabian Grand Prix,HAM,pace_only,52.304,52.304
+Saudi Arabian Grand Prix,HAM,pace_plus_pit,77.138,77.138
+Saudi Arabian Grand Prix,HAM,pace_plus_tyre,52.304,52.304
+Saudi Arabian Grand Prix,HAM,pace_plus_pit_and_tyre,77.138,77.138
+Saudi Arabian Grand Prix,HUL,pace_only,67.878,67.878
+Saudi Arabian Grand Prix,HUL,pace_plus_pit,92.712,92.712
+Saudi Arabian Grand Prix,HUL,pace_plus_tyre,67.878,67.878
+Saudi Arabian Grand Prix,HUL,pace_plus_pit_and_tyre,92.712,92.712
+Australian Grand Prix,ALO,pace_only,-71.657,71.657
+Australian Grand Prix,ALO,pace_plus_pit,-46.881,46.881
+Australian Grand Prix,ALO,pace_plus_tyre,-71.657,71.657
+Australian Grand Prix,ALO,pace_plus_pit_and_tyre,-46.881,46.881
+Australian Grand Prix,HUL,pace_only,-46.839,46.839
+Australian Grand Prix,HUL,pace_plus_pit,-22.063,22.063
+Australian Grand Prix,HUL,pace_plus_tyre,-46.839,46.839
+Australian Grand Prix,HUL,pace_plus_pit_and_tyre,-22.063,22.063
+Australian Grand Prix,LEC,pace_only,-10.734,10.734
+Australian Grand Prix,LEC,pace_plus_pit,-10.734,10.734
+Australian Grand Prix,LEC,pace_plus_tyre,-10.734,10.734
+Australian Grand Prix,LEC,pace_plus_pit_and_tyre,-10.734,10.734
+Australian Grand Prix,NOR,pace_only,-5.568,5.568
+Australian Grand Prix,NOR,pace_plus_pit,-5.568,5.568
+Australian Grand Prix,NOR,pace_plus_tyre,-5.568,5.568
+Australian Grand Prix,NOR,pace_plus_pit_and_tyre,-5.568,5.568
+Australian Grand Prix,PER,pace_only,-25.626,25.626
+Australian Grand Prix,PER,pace_plus_pit,-25.626,25.626
+Australian Grand Prix,PER,pace_plus_tyre,-25.626,25.626
+Australian Grand Prix,PER,pace_plus_pit_and_tyre,-25.626,25.626
+Japanese Grand Prix,ALO,pace_only,51.114,51.114
+Japanese Grand Prix,ALO,pace_plus_pit,51.114,51.114
+Japanese Grand Prix,ALO,pace_plus_tyre,51.114,51.114
+Japanese Grand Prix,ALO,pace_plus_pit_and_tyre,51.114,51.114
+Japanese Grand Prix,HAM,pace_only,43.404,43.404
+Japanese Grand Prix,HAM,pace_plus_pit,43.404,43.404
+Japanese Grand Prix,HAM,pace_plus_tyre,43.404,43.404
+Japanese Grand Prix,HAM,pace_plus_pit_and_tyre,43.404,43.404
+Japanese Grand Prix,LEC,pace_only,44.087,44.087
+Japanese Grand Prix,LEC,pace_plus_pit,44.087,44.087
+Japanese Grand Prix,LEC,pace_plus_tyre,44.087,44.087
+Japanese Grand Prix,LEC,pace_plus_pit_and_tyre,44.087,44.087
+Japanese Grand Prix,NOR,pace_only,26.645,26.645
+Japanese Grand Prix,NOR,pace_plus_pit,26.645,26.645
+Japanese Grand Prix,NOR,pace_plus_tyre,26.645,26.645
+Japanese Grand Prix,NOR,pace_plus_pit_and_tyre,26.645,26.645
+Japanese Grand Prix,PER,pace_only,32.556,32.556
+Japanese Grand Prix,PER,pace_plus_pit,32.556,32.556
+Japanese Grand Prix,PER,pace_plus_tyre,32.556,32.556
+Japanese Grand Prix,PER,pace_plus_pit_and_tyre,32.556,32.556
+Chinese Grand Prix,ALB,pace_only,-310.021,310.021
+Chinese Grand Prix,ALB,pace_plus_pit,-310.021,310.021
+Chinese Grand Prix,ALB,pace_plus_tyre,-310.021,310.021
+Chinese Grand Prix,ALB,pace_plus_pit_and_tyre,-310.021,310.021
+Chinese Grand Prix,ALO,pace_only,-329.584,329.584
+Chinese Grand Prix,ALO,pace_plus_pit,-329.584,329.584
+Chinese Grand Prix,ALO,pace_plus_tyre,-329.584,329.584
+Chinese Grand Prix,ALO,pace_plus_pit_and_tyre,-329.584,329.584
+Chinese Grand Prix,GAS,pace_only,-291.284,291.284
+Chinese Grand Prix,GAS,pace_plus_pit,-291.284,291.284
+Chinese Grand Prix,GAS,pace_plus_tyre,-291.284,291.284
+Chinese Grand Prix,GAS,pace_plus_pit_and_tyre,-291.284,291.284
+Chinese Grand Prix,HAM,pace_only,-305.228,305.228
+Chinese Grand Prix,HAM,pace_plus_pit,-305.228,305.228
+Chinese Grand Prix,HAM,pace_plus_tyre,-305.228,305.228
+Chinese Grand Prix,HAM,pace_plus_pit_and_tyre,-305.228,305.228
+Chinese Grand Prix,HUL,pace_only,-338.834,338.834
+Chinese Grand Prix,HUL,pace_plus_pit,-338.834,338.834
+Chinese Grand Prix,HUL,pace_plus_tyre,-338.834,338.834
+Chinese Grand Prix,HUL,pace_plus_pit_and_tyre,-338.834,338.834
+Miami Grand Prix,ALB,pace_only,-123.999,123.999
+Miami Grand Prix,ALB,pace_plus_pit,-123.999,123.999
+Miami Grand Prix,ALB,pace_plus_tyre,-123.999,123.999
+Miami Grand Prix,ALB,pace_plus_pit_and_tyre,-123.999,123.999
+Miami Grand Prix,ALO,pace_only,-87.869,87.869
+Miami Grand Prix,ALO,pace_plus_pit,-64.767,64.767
+Miami Grand Prix,ALO,pace_plus_tyre,-87.869,87.869
+Miami Grand Prix,ALO,pace_plus_pit_and_tyre,-64.767,64.767
+Miami Grand Prix,BOT,pace_only,-85.84,85.84
+Miami Grand Prix,BOT,pace_plus_pit,-85.84,85.84
+Miami Grand Prix,BOT,pace_plus_tyre,-85.84,85.84
+Miami Grand Prix,BOT,pace_plus_pit_and_tyre,-85.84,85.84
+Miami Grand Prix,GAS,pace_only,-100.475,100.475
+Miami Grand Prix,GAS,pace_plus_pit,-100.475,100.475
+Miami Grand Prix,GAS,pace_plus_tyre,-100.475,100.475
+Miami Grand Prix,GAS,pace_plus_pit_and_tyre,-100.475,100.475
+Miami Grand Prix,HAM,pace_only,-100.343,100.343
+Miami Grand Prix,HAM,pace_plus_pit,-77.241,77.241
+Miami Grand Prix,HAM,pace_plus_tyre,-100.343,100.343
+Miami Grand Prix,HAM,pace_plus_pit_and_tyre,-77.241,77.241
+Emilia Romagna Grand Prix,HAM,pace_only,-13.993,13.993
+Emilia Romagna Grand Prix,HAM,pace_plus_pit,8.947,8.947
+Emilia Romagna Grand Prix,HAM,pace_plus_tyre,-13.993,13.993
+Emilia Romagna Grand Prix,HAM,pace_plus_pit_and_tyre,8.947,8.947
+Emilia Romagna Grand Prix,LEC,pace_only,-13.161,13.161
+Emilia Romagna Grand Prix,LEC,pace_plus_pit,9.779,9.779
+Emilia Romagna Grand Prix,LEC,pace_plus_tyre,-13.161,13.161
+Emilia Romagna Grand Prix,LEC,pace_plus_pit_and_tyre,9.779,9.779
+Emilia Romagna Grand Prix,NOR,pace_only,-7.848,7.848
+Emilia Romagna Grand Prix,NOR,pace_plus_pit,15.092,15.092
+Emilia Romagna Grand Prix,NOR,pace_plus_tyre,-7.848,7.848
+Emilia Romagna Grand Prix,NOR,pace_plus_pit_and_tyre,15.092,15.092
+Emilia Romagna Grand Prix,PER,pace_only,12.577,12.577
+Emilia Romagna Grand Prix,PER,pace_plus_pit,35.517,35.517
+Emilia Romagna Grand Prix,PER,pace_plus_tyre,12.577,12.577
+Emilia Romagna Grand Prix,PER,pace_plus_pit_and_tyre,35.517,35.517
+Emilia Romagna Grand Prix,PIA,pace_only,-0.984,0.984
+Emilia Romagna Grand Prix,PIA,pace_plus_pit,21.956,21.956
+Emilia Romagna Grand Prix,PIA,pace_plus_tyre,-0.984,0.984
+Emilia Romagna Grand Prix,PIA,pace_plus_pit_and_tyre,21.956,21.956
+Monaco Grand Prix,HAM,pace_only,229.579,229.579
+Monaco Grand Prix,HAM,pace_plus_pit,229.579,229.579
+Monaco Grand Prix,HAM,pace_plus_tyre,229.579,229.579
+Monaco Grand Prix,HAM,pace_plus_pit_and_tyre,229.579,229.579
+Monaco Grand Prix,LEC,pace_only,193.527,193.527
+Monaco Grand Prix,LEC,pace_plus_pit,193.527,193.527
+Monaco Grand Prix,LEC,pace_plus_tyre,193.527,193.527
+Monaco Grand Prix,LEC,pace_plus_pit_and_tyre,193.527,193.527
+Monaco Grand Prix,NOR,pace_only,178.484,178.484
+Monaco Grand Prix,NOR,pace_plus_pit,178.484,178.484
+Monaco Grand Prix,NOR,pace_plus_tyre,178.484,178.484
+Monaco Grand Prix,NOR,pace_plus_pit_and_tyre,178.484,178.484
+Monaco Grand Prix,PIA,pace_only,181.593,181.593
+Monaco Grand Prix,PIA,pace_plus_pit,181.593,181.593
+Monaco Grand Prix,PIA,pace_plus_tyre,181.593,181.593
+Monaco Grand Prix,PIA,pace_plus_pit_and_tyre,181.593,181.593
+Monaco Grand Prix,RUS,pace_only,224.154,224.154
+Monaco Grand Prix,RUS,pace_plus_pit,224.154,224.154
+Monaco Grand Prix,RUS,pace_plus_tyre,224.154,224.154
+Monaco Grand Prix,RUS,pace_plus_pit_and_tyre,224.154,224.154
+Canadian Grand Prix,ALO,pace_only,135.327,135.327
+Canadian Grand Prix,ALO,pace_plus_pit,158.729,158.729
+Canadian Grand Prix,ALO,pace_plus_tyre,135.327,135.327
+Canadian Grand Prix,ALO,pace_plus_pit_and_tyre,158.729,158.729
+Canadian Grand Prix,BOT,pace_only,210.408,210.408
+Canadian Grand Prix,BOT,pace_plus_pit,233.81,233.81
+Canadian Grand Prix,BOT,pace_plus_tyre,210.408,210.408
+Canadian Grand Prix,BOT,pace_plus_pit_and_tyre,233.81,233.81
+Canadian Grand Prix,GAS,pace_only,198.992,198.992
+Canadian Grand Prix,GAS,pace_plus_pit,222.394,222.394
+Canadian Grand Prix,GAS,pace_plus_tyre,198.992,198.992
+Canadian Grand Prix,GAS,pace_plus_pit_and_tyre,222.394,222.394
+Canadian Grand Prix,HAM,pace_only,147.134,147.134
+Canadian Grand Prix,HAM,pace_plus_pit,170.536,170.536
+Canadian Grand Prix,HAM,pace_plus_tyre,147.134,147.134
+Canadian Grand Prix,HAM,pace_plus_pit_and_tyre,170.536,170.536
+Canadian Grand Prix,HUL,pace_only,295.955,295.955
+Canadian Grand Prix,HUL,pace_plus_pit,295.955,295.955
+Canadian Grand Prix,HUL,pace_plus_tyre,295.955,295.955
+Canadian Grand Prix,HUL,pace_plus_pit_and_tyre,295.955,295.955
+Spanish Grand Prix,GAS,pace_only,51.831,51.831
+Spanish Grand Prix,GAS,pace_plus_pit,51.831,51.831
+Spanish Grand Prix,GAS,pace_plus_tyre,51.831,51.831
+Spanish Grand Prix,GAS,pace_plus_pit_and_tyre,51.831,51.831
+Spanish Grand Prix,HAM,pace_only,45.631,45.631
+Spanish Grand Prix,HAM,pace_plus_pit,68.824,68.824
+Spanish Grand Prix,HAM,pace_plus_tyre,45.631,45.631
+Spanish Grand Prix,HAM,pace_plus_pit_and_tyre,68.824,68.824
+Spanish Grand Prix,HUL,pace_only,54.414,54.414
+Spanish Grand Prix,HUL,pace_plus_pit,54.414,54.414
+Spanish Grand Prix,HUL,pace_plus_tyre,54.414,54.414
+Spanish Grand Prix,HUL,pace_plus_pit_and_tyre,54.414,54.414
+Spanish Grand Prix,LEC,pace_only,45.323,45.323
+Spanish Grand Prix,LEC,pace_plus_pit,68.516,68.516
+Spanish Grand Prix,LEC,pace_plus_tyre,45.323,45.323
+Spanish Grand Prix,LEC,pace_plus_pit_and_tyre,68.516,68.516
+Spanish Grand Prix,NOR,pace_only,62.766,62.766
+Spanish Grand Prix,NOR,pace_plus_pit,85.959,85.959
+Spanish Grand Prix,NOR,pace_plus_tyre,62.766,62.766
+Spanish Grand Prix,NOR,pace_plus_pit_and_tyre,85.959,85.959
+Austrian Grand Prix,GAS,pace_only,-29.22,29.22
+Austrian Grand Prix,GAS,pace_plus_pit,-6.028,6.028
+Austrian Grand Prix,GAS,pace_plus_tyre,-29.22,29.22
+Austrian Grand Prix,GAS,pace_plus_pit_and_tyre,-6.028,6.028
+Austrian Grand Prix,HAM,pace_only,-27.596,27.596
+Austrian Grand Prix,HAM,pace_plus_pit,-4.404,4.404
+Austrian Grand Prix,HAM,pace_plus_tyre,-27.596,27.596
+Austrian Grand Prix,HAM,pace_plus_pit_and_tyre,-4.404,4.404
+Austrian Grand Prix,HUL,pace_only,-34.23,34.23
+Austrian Grand Prix,HUL,pace_plus_pit,-34.23,34.23
+Austrian Grand Prix,HUL,pace_plus_tyre,-34.23,34.23
+Austrian Grand Prix,HUL,pace_plus_pit_and_tyre,-34.23,34.23
+Austrian Grand Prix,LEC,pace_only,-55.722,55.722
+Austrian Grand Prix,LEC,pace_plus_pit,-55.722,55.722
+Austrian Grand Prix,LEC,pace_plus_tyre,-55.722,55.722
+Austrian Grand Prix,LEC,pace_plus_pit_and_tyre,-55.722,55.722
+Austrian Grand Prix,MAG,pace_only,-36.436,36.436
+Austrian Grand Prix,MAG,pace_plus_pit,-36.436,36.436
+Austrian Grand Prix,MAG,pace_plus_tyre,-36.436,36.436
+Austrian Grand Prix,MAG,pace_plus_pit_and_tyre,-36.436,36.436
+British Grand Prix,ALB,pace_only,-174.802,174.802
+British Grand Prix,ALB,pace_plus_pit,-152.081,152.081
+British Grand Prix,ALB,pace_plus_tyre,-174.802,174.802
+British Grand Prix,ALB,pace_plus_pit_and_tyre,-152.081,152.081
+British Grand Prix,ALO,pace_only,-186.036,186.036
+British Grand Prix,ALO,pace_plus_pit,-163.315,163.315
+British Grand Prix,ALO,pace_plus_tyre,-186.036,186.036
+British Grand Prix,ALO,pace_plus_pit_and_tyre,-163.315,163.315
+British Grand Prix,HAM,pace_only,-175.886,175.886
+British Grand Prix,HAM,pace_plus_pit,-153.165,153.165
+British Grand Prix,HAM,pace_plus_tyre,-175.886,175.886
+British Grand Prix,HAM,pace_plus_pit_and_tyre,-153.165,153.165
+British Grand Prix,HUL,pace_only,-179.201,179.201
+British Grand Prix,HUL,pace_plus_pit,-156.48,156.48
+British Grand Prix,HUL,pace_plus_tyre,-179.201,179.201
+British Grand Prix,HUL,pace_plus_pit_and_tyre,-156.48,156.48
+British Grand Prix,MAG,pace_only,-189.671,189.671
+British Grand Prix,MAG,pace_plus_pit,-166.95,166.95
+British Grand Prix,MAG,pace_plus_tyre,-189.671,189.671
+British Grand Prix,MAG,pace_plus_pit_and_tyre,-166.95,166.95

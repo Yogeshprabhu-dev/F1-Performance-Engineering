@@ -1,0 +1,25 @@
+
+seasons:
+  - 2024
+  - 2025
+
+collection:
+  all_events: true
+  all_available_sessions: true
+  include_practice: true
+  include_qualifying: true
+  include_sprint: true
+  include_race: true
+
+initial_validation:
+  season: 2024
+  event: "Bahrain Grand Prix"
+
+session_types:
+  - FP1
+  - FP2
+  - FP3
+  - Q
+  - SQ
+  - S
+  - R

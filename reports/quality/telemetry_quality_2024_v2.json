@@ -1,0 +1,18 @@
+{
+    "season": 2024,
+    "sessions_analyzed": 120,
+    "driver_records": 2384,
+    "status_counts": {
+        "SUCCESS": 2364,
+        "NO_VALID_LAP": 20
+    },
+    "quality_counts": {
+        "PASS": 2362,
+        "NO_VALID_LAP": 20,
+        "CAR_DATA_INVALID": 1,
+        "CAR_AND_POSITION_INVALID": 1
+    },
+    "average_car_samples": 325.18358714043995,
+    "average_position_samples": 331.9010152284264,
+    "average_car_sampling_interval_seconds": 0.24
+}

@@ -1,0 +1,18 @@
+{
+    "season": 2024,
+    "input_records": 46394,
+    "output_records": 46394,
+    "classification_counts": {
+        "STANDARD_CANDIDATE": 37018,
+        "REVIEW_PACE_ANOMALY": 5210,
+        "NOT_ASSESSED_SHORT_STINT": 4166
+    },
+    "thresholds": {
+        "minimum_neighbours": 2,
+        "minimum_lap_deviation_seconds": 8.0,
+        "lap_deviation_ratio": 0.08,
+        "minimum_sector_deviation_seconds": 4.0,
+        "sector_deviation_ratio": 0.12
+    },
+    "important_note": "Pace anomalies are flagged for review. They are not automatically removed from the dataset."
+}

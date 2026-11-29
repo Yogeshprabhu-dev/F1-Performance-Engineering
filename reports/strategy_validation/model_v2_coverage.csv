@@ -1,0 +1,241 @@
+GrandPrix,Driver,Candidate,Width_s,Covered,Experimental
+Bahrain Grand Prix,ALO,pace_only,300.0,True,True
+Bahrain Grand Prix,ALO,pace_plus_pit,300.0,True,True
+Bahrain Grand Prix,ALO,pace_plus_tyre,300.0,True,True
+Bahrain Grand Prix,ALO,pace_plus_pit_and_tyre,300.0,True,True
+Bahrain Grand Prix,HAM,pace_only,300.0,True,True
+Bahrain Grand Prix,HAM,pace_plus_pit,300.0,True,True
+Bahrain Grand Prix,HAM,pace_plus_tyre,300.0,True,True
+Bahrain Grand Prix,HAM,pace_plus_pit_and_tyre,300.0,True,True
+Bahrain Grand Prix,LEC,pace_only,300.0,True,True
+Bahrain Grand Prix,LEC,pace_plus_pit,300.0,True,True
+Bahrain Grand Prix,LEC,pace_plus_tyre,300.0,True,True
+Bahrain Grand Prix,LEC,pace_plus_pit_and_tyre,300.0,True,True
+Bahrain Grand Prix,NOR,pace_only,300.0,True,True
+Bahrain Grand Prix,NOR,pace_plus_pit,300.0,True,True
+Bahrain Grand Prix,NOR,pace_plus_tyre,300.0,True,True
+Bahrain Grand Prix,NOR,pace_plus_pit_and_tyre,300.0,True,True
+Bahrain Grand Prix,PER,pace_only,300.0,True,True
+Bahrain Grand Prix,PER,pace_plus_pit,300.0,True,True
+Bahrain Grand Prix,PER,pace_plus_tyre,300.0,True,True
+Bahrain Grand Prix,PER,pace_plus_pit_and_tyre,300.0,True,True
+Saudi Arabian Grand Prix,ALB,pace_only,23.926,True,True
+Saudi Arabian Grand Prix,ALB,pace_plus_pit,23.926,True,True
+Saudi Arabian Grand Prix,ALB,pace_plus_tyre,23.926,True,True
+Saudi Arabian Grand Prix,ALB,pace_plus_pit_and_tyre,23.926,True,True
+Saudi Arabian Grand Prix,ALO,pace_only,23.926,True,True
+Saudi Arabian Grand Prix,ALO,pace_plus_pit,23.926,True,True
+Saudi Arabian Grand Prix,ALO,pace_plus_tyre,23.926,True,True
+Saudi Arabian Grand Prix,ALO,pace_plus_pit_and_tyre,23.926,True,True
+Saudi Arabian Grand Prix,BEA,pace_only,23.926,False,True
+Saudi Arabian Grand Prix,BEA,pace_plus_pit,23.926,False,True
+Saudi Arabian Grand Prix,BEA,pace_plus_tyre,23.926,False,True
+Saudi Arabian Grand Prix,BEA,pace_plus_pit_and_tyre,23.926,False,True
+Saudi Arabian Grand Prix,HAM,pace_only,23.926,True,True
+Saudi Arabian Grand Prix,HAM,pace_plus_pit,23.926,False,True
+Saudi Arabian Grand Prix,HAM,pace_plus_tyre,23.926,True,True
+Saudi Arabian Grand Prix,HAM,pace_plus_pit_and_tyre,23.926,False,True
+Saudi Arabian Grand Prix,HUL,pace_only,23.926,True,True
+Saudi Arabian Grand Prix,HUL,pace_plus_pit,23.926,False,True
+Saudi Arabian Grand Prix,HUL,pace_plus_tyre,23.926,True,True
+Saudi Arabian Grand Prix,HUL,pace_plus_pit_and_tyre,23.926,False,True
+Australian Grand Prix,ALO,pace_only,29.13,False,True
+Australian Grand Prix,ALO,pace_plus_pit,40.416,False,True
+Australian Grand Prix,ALO,pace_plus_tyre,29.13,False,True
+Australian Grand Prix,ALO,pace_plus_pit_and_tyre,40.416,False,True
+Australian Grand Prix,HUL,pace_only,29.13,False,True
+Australian Grand Prix,HUL,pace_plus_pit,40.416,False,True
+Australian Grand Prix,HUL,pace_plus_tyre,29.13,False,True
+Australian Grand Prix,HUL,pace_plus_pit_and_tyre,40.416,False,True
+Australian Grand Prix,LEC,pace_only,29.13,False,True
+Australian Grand Prix,LEC,pace_plus_pit,40.416,False,True
+Australian Grand Prix,LEC,pace_plus_tyre,29.13,False,True
+Australian Grand Prix,LEC,pace_plus_pit_and_tyre,40.416,False,True
+Australian Grand Prix,NOR,pace_only,29.13,False,True
+Australian Grand Prix,NOR,pace_plus_pit,40.416,False,True
+Australian Grand Prix,NOR,pace_plus_tyre,29.13,False,True
+Australian Grand Prix,NOR,pace_plus_pit_and_tyre,40.416,False,True
+Australian Grand Prix,PER,pace_only,29.13,False,True
+Australian Grand Prix,PER,pace_plus_pit,40.416,False,True
+Australian Grand Prix,PER,pace_plus_tyre,29.13,False,True
+Australian Grand Prix,PER,pace_plus_pit_and_tyre,40.416,False,True
+Japanese Grand Prix,ALO,pace_only,127.191,True,True
+Japanese Grand Prix,ALO,pace_plus_pit,113.812,True,True
+Japanese Grand Prix,ALO,pace_plus_tyre,127.191,True,True
+Japanese Grand Prix,ALO,pace_plus_pit_and_tyre,113.812,True,True
+Japanese Grand Prix,HAM,pace_only,127.191,True,True
+Japanese Grand Prix,HAM,pace_plus_pit,113.812,True,True
+Japanese Grand Prix,HAM,pace_plus_tyre,127.191,True,True
+Japanese Grand Prix,HAM,pace_plus_pit_and_tyre,113.812,True,True
+Japanese Grand Prix,LEC,pace_only,127.191,True,True
+Japanese Grand Prix,LEC,pace_plus_pit,113.812,True,True
+Japanese Grand Prix,LEC,pace_plus_tyre,127.191,True,True
+Japanese Grand Prix,LEC,pace_plus_pit_and_tyre,113.812,True,True
+Japanese Grand Prix,NOR,pace_only,127.191,True,True
+Japanese Grand Prix,NOR,pace_plus_pit,113.812,True,True
+Japanese Grand Prix,NOR,pace_plus_tyre,127.191,True,True
+Japanese Grand Prix,NOR,pace_plus_pit_and_tyre,113.812,True,True
+Japanese Grand Prix,PER,pace_only,127.191,True,True
+Japanese Grand Prix,PER,pace_plus_pit,113.813,True,True
+Japanese Grand Prix,PER,pace_plus_tyre,127.191,True,True
+Japanese Grand Prix,PER,pace_plus_pit_and_tyre,113.813,True,True
+Chinese Grand Prix,ALB,pace_only,119.477,False,False
+Chinese Grand Prix,ALB,pace_plus_pit,104.606,False,False
+Chinese Grand Prix,ALB,pace_plus_tyre,119.477,False,False
+Chinese Grand Prix,ALB,pace_plus_pit_and_tyre,104.606,False,False
+Chinese Grand Prix,ALO,pace_only,119.477,False,False
+Chinese Grand Prix,ALO,pace_plus_pit,104.606,False,False
+Chinese Grand Prix,ALO,pace_plus_tyre,119.477,False,False
+Chinese Grand Prix,ALO,pace_plus_pit_and_tyre,104.606,False,False
+Chinese Grand Prix,GAS,pace_only,119.477,False,False
+Chinese Grand Prix,GAS,pace_plus_pit,104.606,False,False
+Chinese Grand Prix,GAS,pace_plus_tyre,119.477,False,False
+Chinese Grand Prix,GAS,pace_plus_pit_and_tyre,104.606,False,False
+Chinese Grand Prix,HAM,pace_only,119.477,False,False
+Chinese Grand Prix,HAM,pace_plus_pit,104.606,False,False
+Chinese Grand Prix,HAM,pace_plus_tyre,119.477,False,False
+Chinese Grand Prix,HAM,pace_plus_pit_and_tyre,104.606,False,False
+Chinese Grand Prix,HUL,pace_only,119.477,False,False
+Chinese Grand Prix,HUL,pace_plus_pit,104.606,False,False
+Chinese Grand Prix,HUL,pace_plus_tyre,119.477,False,False
+Chinese Grand Prix,HUL,pace_plus_pit_and_tyre,104.606,False,False
+Miami Grand Prix,ALB,pace_only,396.123,True,False
+Miami Grand Prix,ALB,pace_plus_pit,402.809,True,False
+Miami Grand Prix,ALB,pace_plus_tyre,396.123,True,False
+Miami Grand Prix,ALB,pace_plus_pit_and_tyre,402.809,True,False
+Miami Grand Prix,ALO,pace_only,396.123,True,False
+Miami Grand Prix,ALO,pace_plus_pit,402.809,True,False
+Miami Grand Prix,ALO,pace_plus_tyre,396.123,True,False
+Miami Grand Prix,ALO,pace_plus_pit_and_tyre,402.809,True,False
+Miami Grand Prix,BOT,pace_only,396.123,True,False
+Miami Grand Prix,BOT,pace_plus_pit,402.809,True,False
+Miami Grand Prix,BOT,pace_plus_tyre,396.123,True,False
+Miami Grand Prix,BOT,pace_plus_pit_and_tyre,402.809,True,False
+Miami Grand Prix,GAS,pace_only,396.123,True,False
+Miami Grand Prix,GAS,pace_plus_pit,402.809,True,False
+Miami Grand Prix,GAS,pace_plus_tyre,396.123,True,False
+Miami Grand Prix,GAS,pace_plus_pit_and_tyre,402.809,True,False
+Miami Grand Prix,HAM,pace_only,396.123,True,False
+Miami Grand Prix,HAM,pace_plus_pit,402.809,True,False
+Miami Grand Prix,HAM,pace_plus_tyre,396.123,True,False
+Miami Grand Prix,HAM,pace_plus_pit_and_tyre,402.809,True,False
+Emilia Romagna Grand Prix,HAM,pace_only,390.428,True,False
+Emilia Romagna Grand Prix,HAM,pace_plus_pit,397.918,True,False
+Emilia Romagna Grand Prix,HAM,pace_plus_tyre,390.428,True,False
+Emilia Romagna Grand Prix,HAM,pace_plus_pit_and_tyre,397.918,True,False
+Emilia Romagna Grand Prix,LEC,pace_only,390.428,True,False
+Emilia Romagna Grand Prix,LEC,pace_plus_pit,397.918,True,False
+Emilia Romagna Grand Prix,LEC,pace_plus_tyre,390.428,True,False
+Emilia Romagna Grand Prix,LEC,pace_plus_pit_and_tyre,397.918,True,False
+Emilia Romagna Grand Prix,NOR,pace_only,390.428,True,False
+Emilia Romagna Grand Prix,NOR,pace_plus_pit,397.918,True,False
+Emilia Romagna Grand Prix,NOR,pace_plus_tyre,390.428,True,False
+Emilia Romagna Grand Prix,NOR,pace_plus_pit_and_tyre,397.918,True,False
+Emilia Romagna Grand Prix,PER,pace_only,390.428,True,False
+Emilia Romagna Grand Prix,PER,pace_plus_pit,397.918,True,False
+Emilia Romagna Grand Prix,PER,pace_plus_tyre,390.428,True,False
+Emilia Romagna Grand Prix,PER,pace_plus_pit_and_tyre,397.918,True,False
+Emilia Romagna Grand Prix,PIA,pace_only,390.428,True,False
+Emilia Romagna Grand Prix,PIA,pace_plus_pit,397.918,True,False
+Emilia Romagna Grand Prix,PIA,pace_plus_tyre,390.428,True,False
+Emilia Romagna Grand Prix,PIA,pace_plus_pit_and_tyre,397.918,True,False
+Monaco Grand Prix,HAM,pace_only,384.733,False,False
+Monaco Grand Prix,HAM,pace_plus_pit,393.027,False,False
+Monaco Grand Prix,HAM,pace_plus_tyre,384.733,False,False
+Monaco Grand Prix,HAM,pace_plus_pit_and_tyre,393.027,False,False
+Monaco Grand Prix,LEC,pace_only,384.733,False,False
+Monaco Grand Prix,LEC,pace_plus_pit,393.027,False,False
+Monaco Grand Prix,LEC,pace_plus_tyre,384.733,False,False
+Monaco Grand Prix,LEC,pace_plus_pit_and_tyre,393.027,False,False
+Monaco Grand Prix,NOR,pace_only,384.733,False,False
+Monaco Grand Prix,NOR,pace_plus_pit,393.027,False,False
+Monaco Grand Prix,NOR,pace_plus_tyre,384.733,False,False
+Monaco Grand Prix,NOR,pace_plus_pit_and_tyre,393.027,False,False
+Monaco Grand Prix,PIA,pace_only,384.733,False,False
+Monaco Grand Prix,PIA,pace_plus_pit,393.027,False,False
+Monaco Grand Prix,PIA,pace_plus_tyre,384.733,False,False
+Monaco Grand Prix,PIA,pace_plus_pit_and_tyre,393.027,False,False
+Monaco Grand Prix,RUS,pace_only,384.733,False,False
+Monaco Grand Prix,RUS,pace_plus_pit,393.027,False,False
+Monaco Grand Prix,RUS,pace_plus_tyre,384.733,False,False
+Monaco Grand Prix,RUS,pace_plus_pit_and_tyre,393.027,False,False
+Canadian Grand Prix,ALO,pace_only,506.057,True,False
+Canadian Grand Prix,ALO,pace_plus_pit,506.057,True,False
+Canadian Grand Prix,ALO,pace_plus_tyre,506.057,True,False
+Canadian Grand Prix,ALO,pace_plus_pit_and_tyre,506.057,True,False
+Canadian Grand Prix,BOT,pace_only,506.057,False,False
+Canadian Grand Prix,BOT,pace_plus_pit,506.057,False,False
+Canadian Grand Prix,BOT,pace_plus_tyre,506.057,False,False
+Canadian Grand Prix,BOT,pace_plus_pit_and_tyre,506.057,False,False
+Canadian Grand Prix,GAS,pace_only,506.057,False,False
+Canadian Grand Prix,GAS,pace_plus_pit,506.057,False,False
+Canadian Grand Prix,GAS,pace_plus_tyre,506.057,False,False
+Canadian Grand Prix,GAS,pace_plus_pit_and_tyre,506.057,False,False
+Canadian Grand Prix,HAM,pace_only,506.057,True,False
+Canadian Grand Prix,HAM,pace_plus_pit,506.057,True,False
+Canadian Grand Prix,HAM,pace_plus_tyre,506.057,True,False
+Canadian Grand Prix,HAM,pace_plus_pit_and_tyre,506.057,True,False
+Canadian Grand Prix,HUL,pace_only,506.057,False,False
+Canadian Grand Prix,HUL,pace_plus_pit,506.057,False,False
+Canadian Grand Prix,HUL,pace_plus_tyre,506.057,False,False
+Canadian Grand Prix,HUL,pace_plus_pit_and_tyre,506.057,False,False
+Spanish Grand Prix,GAS,pace_only,530.467,True,False
+Spanish Grand Prix,GAS,pace_plus_pit,537.556,True,False
+Spanish Grand Prix,GAS,pace_plus_tyre,530.467,True,False
+Spanish Grand Prix,GAS,pace_plus_pit_and_tyre,537.556,True,False
+Spanish Grand Prix,HAM,pace_only,530.467,True,False
+Spanish Grand Prix,HAM,pace_plus_pit,537.556,True,False
+Spanish Grand Prix,HAM,pace_plus_tyre,530.467,True,False
+Spanish Grand Prix,HAM,pace_plus_pit_and_tyre,537.556,True,False
+Spanish Grand Prix,HUL,pace_only,530.467,True,False
+Spanish Grand Prix,HUL,pace_plus_pit,537.556,True,False
+Spanish Grand Prix,HUL,pace_plus_tyre,530.467,True,False
+Spanish Grand Prix,HUL,pace_plus_pit_and_tyre,537.556,True,False
+Spanish Grand Prix,LEC,pace_only,530.467,True,False
+Spanish Grand Prix,LEC,pace_plus_pit,537.556,True,False
+Spanish Grand Prix,LEC,pace_plus_tyre,530.467,True,False
+Spanish Grand Prix,LEC,pace_plus_pit_and_tyre,537.556,True,False
+Spanish Grand Prix,NOR,pace_only,530.467,True,False
+Spanish Grand Prix,NOR,pace_plus_pit,537.556,True,False
+Spanish Grand Prix,NOR,pace_plus_tyre,530.467,True,False
+Spanish Grand Prix,NOR,pace_plus_pit_and_tyre,537.556,True,False
+Austrian Grand Prix,GAS,pace_only,525.832,True,False
+Austrian Grand Prix,GAS,pace_plus_pit,535.002,True,False
+Austrian Grand Prix,GAS,pace_plus_tyre,525.832,True,False
+Austrian Grand Prix,GAS,pace_plus_pit_and_tyre,535.002,True,False
+Austrian Grand Prix,HAM,pace_only,525.832,True,False
+Austrian Grand Prix,HAM,pace_plus_pit,535.002,True,False
+Austrian Grand Prix,HAM,pace_plus_tyre,525.832,True,False
+Austrian Grand Prix,HAM,pace_plus_pit_and_tyre,535.002,True,False
+Austrian Grand Prix,HUL,pace_only,525.832,True,False
+Austrian Grand Prix,HUL,pace_plus_pit,535.002,True,False
+Austrian Grand Prix,HUL,pace_plus_tyre,525.832,True,False
+Austrian Grand Prix,HUL,pace_plus_pit_and_tyre,535.002,True,False
+Austrian Grand Prix,LEC,pace_only,525.832,True,False
+Austrian Grand Prix,LEC,pace_plus_pit,535.002,True,False
+Austrian Grand Prix,LEC,pace_plus_tyre,525.832,True,False
+Austrian Grand Prix,LEC,pace_plus_pit_and_tyre,535.002,True,False
+Austrian Grand Prix,MAG,pace_only,525.832,True,False
+Austrian Grand Prix,MAG,pace_plus_pit,535.002,True,False
+Austrian Grand Prix,MAG,pace_plus_tyre,525.832,True,False
+Austrian Grand Prix,MAG,pace_plus_pit_and_tyre,535.002,True,False
+British Grand Prix,ALB,pace_only,521.198,True,False
+British Grand Prix,ALB,pace_plus_pit,532.448,True,False
+British Grand Prix,ALB,pace_plus_tyre,521.198,True,False
+British Grand Prix,ALB,pace_plus_pit_and_tyre,532.448,True,False
+British Grand Prix,ALO,pace_only,521.198,True,False
+British Grand Prix,ALO,pace_plus_pit,532.448,True,False
+British Grand Prix,ALO,pace_plus_tyre,521.198,True,False
+British Grand Prix,ALO,pace_plus_pit_and_tyre,532.448,True,False
+British Grand Prix,HAM,pace_only,521.198,True,False
+British Grand Prix,HAM,pace_plus_pit,532.447,True,False
+British Grand Prix,HAM,pace_plus_tyre,521.198,True,False
+British Grand Prix,HAM,pace_plus_pit_and_tyre,532.447,True,False
+British Grand Prix,HUL,pace_only,521.198,True,False
+British Grand Prix,HUL,pace_plus_pit,532.447,True,False
+British Grand Prix,HUL,pace_plus_tyre,521.198,True,False
+British Grand Prix,HUL,pace_plus_pit_and_tyre,532.447,True,False
+British Grand Prix,MAG,pace_only,521.198,True,False
+British Grand Prix,MAG,pace_plus_pit,532.448,True,False
+British Grand Prix,MAG,pace_plus_tyre,521.198,True,False
+British Grand Prix,MAG,pace_plus_pit_and_tyre,532.448,True,False

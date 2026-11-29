@@ -1,0 +1,49 @@
+{
+    "version": "4.1",
+    "season": 2024,
+    "sessions_analyzed": 120,
+    "driver_records": 2384,
+    "quality_counts": {
+        "PASS": 2354,
+        "NO_VALID_LAP": 20,
+        "CAR_DATA_PARTIAL": 3,
+        "POSITION_DATA_PARTIAL": 3,
+        "CAR_AND_POSITION_PARTIAL": 2,
+        "CAR_DATA_INVALID": 1,
+        "CAR_AND_POSITION_INVALID": 1
+    },
+    "stream_quality_counts": {
+        "car_quality_status": {
+            "PASS": 2357,
+            "NOT_ASSESSED": 20,
+            "PARTIAL": 5,
+            "INVALID": 2
+        },
+        "position_quality_status": {
+            "PASS": 2358,
+            "NOT_ASSESSED": 20,
+            "PARTIAL": 5,
+            "INVALID": 1
+        },
+        "distance_quality_status": {
+            "PASS": 2357,
+            "NOT_ASSESSED": 20,
+            "PARTIAL": 5,
+            "INVALID": 2
+        }
+    },
+    "warning_counts": {
+        "DISTANCE_DATA_PARTIAL_COVERAGE": 5,
+        "CAR_DATA_PARTIAL_COVERAGE": 5,
+        "CAR_SAMPLING_GAP": 20,
+        "DISTANCE_STATIONARY_OR_ALL_ZERO": 2,
+        "POSITION_DATA_PARTIAL_COVERAGE": 5
+    },
+    "thresholds": {
+        "coverage_tolerance_seconds": 1.0,
+        "sampling_gap_warning_seconds": 2.0,
+        "position_zero_xy_ratio_warning": 0.8,
+        "distance_stationary_span_threshold_m": 1.0
+    },
+    "classification_note": "Overall quality_result is based on car and position streams. Distance quality is reported separately and cannot invalidate otherwise usable car or position telemetry."
+}

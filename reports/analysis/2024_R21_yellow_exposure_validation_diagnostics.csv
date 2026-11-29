@@ -1,0 +1,2 @@
+input_records,matched_strata,unique_drivers,sectors_compared,exposure_groups_compared,bootstrap_iterations_requested,random_seed
+2797,156,18,3,5,2000,42

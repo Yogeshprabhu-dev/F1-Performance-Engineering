@@ -1,0 +1,39 @@
+
+project:
+  name: "F1 Performance Engineering"
+  version: "1.0.0"
+  description: "F1 telemetry and performance analysis"
+
+environment:
+  timezone: "UTC"
+  python_version: "3.10"
+
+paths:
+  data_root: "data"
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  cache: "data/cache"
+  manifests: "data/manifests"
+  external: "data/external"
+  reports: "reports"
+  logs: "reports/logs"
+
+data:
+  storage_format: "parquet"
+  preserve_raw: true
+  compression: "snappy"
+
+fastf1:
+  cache_enabled: true
+  cache_path: "data/cache/fastf1"
+  telemetry_frequency: "original"
+  interpolation: false
+
+logging:
+  level: "INFO"
+  file: "reports/logs/project.log"
+
+validation:
+  enabled: true
+  fail_on_schema_error: true
+  allow_missing_optional_fields: true

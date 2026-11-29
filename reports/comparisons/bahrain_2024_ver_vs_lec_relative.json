@@ -1,0 +1,9 @@
+{
+    "alignment_method": "independently normalized observed lap distance",
+    "comparison_points": 1001,
+    "progress_start": 0.0,
+    "progress_end": 1.0,
+    "ver_distance_span_m": 5341.800555555555,
+    "lec_distance_span_m": 5367.753333333328,
+    "warning": "Normalized progress is not absolute physical track position. Use position coordinates for precise corner mapping."
+}

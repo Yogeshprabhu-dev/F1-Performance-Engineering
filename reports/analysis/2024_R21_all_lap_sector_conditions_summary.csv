@@ -1,0 +1,4 @@
+sector,records,context_available,context_status_complete,yellow_exposed,safety_car_exposed,red_flag_exposed,vsc_exposed,after_race,clipped_at_chequered,strict_eligible,unique_drivers
+S1,1134,1098,1098,54,88,1,18,0,3,1095,18
+S2,1134,1095,1095,86,105,17,24,3,11,1084,18
+S3,1134,1119,1119,110,96,17,21,14,1,1118,18

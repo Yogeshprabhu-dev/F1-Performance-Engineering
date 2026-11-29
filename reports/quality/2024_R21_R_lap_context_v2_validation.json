@@ -1,0 +1,123 @@
+{
+    "report_created_utc": "2026-11-27T04:34:06.176743+00:00",
+    "event": "São Paulo Grand Prix",
+    "season": 2024,
+    "session": "Race",
+    "source": "FastF1 local cache and processed project datasets",
+    "v1_file": "data\\processed\\2024\\race_context\\2024_R21_R_lap_context.csv",
+    "v2_file": "data\\processed\\2024\\race_context\\2024_R21_R_lap_context_v2.csv",
+    "record_comparison": {
+        "v1_rows": 943,
+        "v2_rows": 943,
+        "v1_duplicate_keys": 0,
+        "v2_duplicate_keys": 0,
+        "same_lap_keys": true
+    },
+    "column_comparison": {
+        "v1_columns": 125,
+        "v2_columns": 131,
+        "common_columns": 125,
+        "v1_only_columns": [],
+        "v2_only_columns": [
+            "Sector1SessionTime_UTC_effective",
+            "Sector1SessionTime_UTC_reconstructed",
+            "Sector1SessionTime_reconstructed",
+            "Sector1SessionTime_reconstructed_flag",
+            "Sector1SessionTime_reconstruction_difference_seconds",
+            "Sector1SessionTime_reconstruction_method"
+        ]
+    },
+    "changed_original_columns": {
+        "S1_after_race": 2,
+        "S1_clipped_at_chequered": 2,
+        "S1_covered_seconds": 2,
+        "S1_duration_seconds": 2,
+        "S1_message_at_end": 2,
+        "S1_status_1_seconds": 2,
+        "S1_status_2_seconds": 2,
+        "S1_status_4_seconds": 2,
+        "S1_status_5_seconds": 2,
+        "S1_status_6_seconds": 2,
+        "S1_status_7_seconds": 2,
+        "S1_status_at_end": 2,
+        "S1_transition_count": 2,
+        "S1_uncovered_seconds": 2,
+        "S2_after_race": 2,
+        "S2_clipped_at_chequered": 2,
+        "S2_covered_seconds": 2,
+        "S2_duration_seconds": 2,
+        "S2_message_at_end": 2,
+        "S2_status_1_seconds": 2,
+        "S2_status_2_seconds": 2,
+        "S2_status_4_seconds": 2,
+        "S2_status_5_seconds": 2,
+        "S2_status_6_seconds": 2,
+        "S2_status_7_seconds": 2,
+        "S2_status_at_end": 2,
+        "S2_transition_count": 2,
+        "S2_uncovered_seconds": 2
+    },
+    "changed_lap_records": [
+        {
+            "driver": "LAW",
+            "lap_number": 62.0
+        },
+        {
+            "driver": "PER",
+            "lap_number": 54.0
+        }
+    ],
+    "reconstruction": {
+        "method": "LAPSTART_PLUS_SECTOR1TIME",
+        "reconstructed_boundaries": 2,
+        "affected_laps": {
+            "LAW_Lap_62": {
+                "driver": "LAW",
+                "lap": 62,
+                "signed_difference_seconds": -0.05,
+                "absolute_difference_seconds": 0.05,
+                "method": "LAPSTART_PLUS_SECTOR1TIME"
+            },
+            "PER_Lap_54": {
+                "driver": "PER",
+                "lap": 54,
+                "signed_difference_seconds": -0.03,
+                "absolute_difference_seconds": 0.03,
+                "method": "LAPSTART_PLUS_SECTOR1TIME"
+            }
+        },
+        "maximum_allowed_difference_seconds": 0.1
+    },
+    "sector_coverage": {
+        "S1": {
+            "counted_intervals": 943,
+            "maximum_absolute_uncovered_seconds": 3.552713678800501e-15,
+            "validation": "PASS"
+        },
+        "S2": {
+            "counted_intervals": 943,
+            "maximum_absolute_uncovered_seconds": 7.105427357601002e-15,
+            "validation": "PASS"
+        },
+        "S3": {
+            "counted_intervals": 943,
+            "maximum_absolute_uncovered_seconds": 3.552713678800501e-15,
+            "validation": "PASS"
+        }
+    },
+    "checks": {
+        "same_row_count": true,
+        "v1_unique_keys": true,
+        "v2_unique_keys": true,
+        "same_lap_keys": true,
+        "all_v1_columns_preserved": true,
+        "expected_new_columns": true,
+        "only_expected_sector_context_columns_changed": true,
+        "only_two_expected_laps_changed": true,
+        "exactly_two_reconstructed_boundaries": true,
+        "reconstruction_difference_within_0_10_seconds": true,
+        "all_sector_coverage_checks_pass": true
+    },
+    "overall_validation": "PASS",
+    "qualification": "Reconstructed S1 timestamps are estimates, not original FastF1 timing values. Validation applies to this São Paulo 2024 Race dataset and does not establish season-wide validity."
+}
